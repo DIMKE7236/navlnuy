@@ -15,6 +15,7 @@ putinground = Sprite('PTN/putin-win.gif', 0, 0, WIN_W, WIN_H)
 putin = Putin('PTN/putinforma.jpg', WIN_W - RAZM, 0, RAZM, RAZM)
 zelua = Ball('PTN/ball_lenskua.jpg', RAZM, RAZM)
 trump = Putin('PTN/trumpforma.png', 0, 0, RAZM, RAZM)
+
 putin.rect.centery = WIN_H // 2
 trump.rect.centery = WIN_H // 2
 #звуки
