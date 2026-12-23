@@ -1,7 +1,8 @@
 #Константы:
 #размеры
 WIN_W, WIN_H = 1000, 800
-RAZM = 60
+RAZM = 50
+RAZM_H = 200
 #цвета
 BLACK = (0, 0, 0)
 GREEN = (36, 255, 10)
@@ -10,4 +11,6 @@ WHITE = (255, 255, 255)
 SPEED_BALL = 625
 SPEED_PUTIN = 625
 #PUTIN
-PUTIN =5
+PUTIN = 5
+#PUTIN_WIN
+PUTIN_WIN = 6
